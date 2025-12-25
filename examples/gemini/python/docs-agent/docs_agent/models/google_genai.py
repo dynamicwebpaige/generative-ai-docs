@@ -452,10 +452,10 @@ class Gemini(GenerativeLanguageModel):
         gemini_multimodal_models = [
             "models/gemini-1.5",
             "models/gemini-2.0",
-            "models/gemini-2.5",
+            "models/gemini-3.0",
             "gemini-1.5",
             "gemini-2.0",
-            "gemini-2.5",
+            "gemini-3.0",
         ]
         if any(
             self.language_model.startswith(model) for model in gemini_multimodal_models
